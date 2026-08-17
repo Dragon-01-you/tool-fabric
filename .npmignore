@@ -1,0 +1,4 @@
+# Exclude test suites and dev artifacts from the published tarball
+src/tests
+.npm-cache
+*.tgz

@@ -1,0 +1,27 @@
+{
+  "tools": [
+    {
+      "name": "github_get_pr",
+      "description": "Get a pull request by number",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "repo": { "type": "string" },
+          "pr_number": { "type": "integer" }
+        },
+        "required": ["repo", "pr_number"]
+      }
+    },
+    {
+      "name": "github_list_issues",
+      "description": "List issues in a repository",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "repo": { "type": "string" }
+        },
+        "required": ["repo"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "name": "tool-fabric",
+  "version": "1.0.0",
+  "description": "Universal tool adapter layer for AI agents - connect any tool with one line of code",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./parsers": "./src/parsers/index.js",
+    "./connectors": "./src/connectors/connector.js",
+    "./discovery": "./src/discovery/discovery.js",
+    "./cli": "./src/discovery/cli-scanner.js",
+    "./registry": "./src/registry/tool-registry.js",
+    "./serve": "./src/registry/serve.js",
+    "./validate": "./src/registry/validate.js",
+    "./cache": "./src/cache/schema-cache.js",
+    "./performance": "./src/performance/monitor.js",
+    "./token-usage": "./src/performance/token-usage.js",
+    "./router": "./src/router/recommender.js",
+    "./mcp": "./src/mcp/mcp-client.js",
+    "./mcp-stdio": "./src/mcp/mcp-stdio-client.js",
+    "./exec": "./src/utils/exec.js",
+    "./graphql": "./src/parsers/graphql.js",
+    "./grpc": "./src/parsers/grpc.js"
+  },
+  "files": [
+    "src/cache",
+    "src/connectors",
+    "src/converters",
+    "src/discovery",
+    "src/mcp",
+    "src/parsers",
+    "src/performance",
+    "src/registry",
+    "src/router",
+    "src/utils",
+    "src/index.js",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test src/tests/*.test.js",
+    "test:all": "node src/tests/run-all.mjs",
+    "test:coverage": "node --experimental-test-coverage src/tests/run-all.mjs",
+    "start": "node src/index.js",
+    "lint": "eslint src/**/*.js",
+    "example:basic": "node examples/basic-usage.js",
+    "example:smart": "node examples/smart-connectivity.js",
+    "example:token": "node examples/token-savings-demo.js",
+    "example:api": "node examples/real-api-test.js",
+    "example:stdio-mcp": "node examples/stdio-mcp.js",
+    "example:cli-exec": "node examples/cli-execution.js",
+    "example:registry-server": "node examples/registry-server.js",
+    "example:benchmark": "node examples/benchmark.js",
+    "example:mixed-batch": "node examples/mixed-batch.js",
+    "example:external-mcp": "node examples/external-mcp.js",
+    "example:flaky-stdio": "node examples/flaky-stdio.js",
+    "example:marketplace": "node examples/marketplace-idempotent.js",
+    "example:smart-marketplace": "node examples/smart-marketplace.js"
+  },
+  "keywords": [
+    "ai",
+    "tool",
+    "adapter",
+    "mcp",
+    "openapi",
+    "agent",
+    "connector",
+    "registry",
+    "discovery",
+    "token",
+    "llm"
+  ],
+  "author": "DeepSeek Community",
+  "license": "MIT",
+  "dependencies": {
+    "yaml": "^2.3.0",
+    "ajv": "^8.12.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.50.0"
+  }
+}
